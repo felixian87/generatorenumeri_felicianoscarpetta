@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">generatorenumeri</string>
+    <string name="initial_number">Premi il pulsante</string>
+    <string name="generate_button_text">Genera Numero Casuale</string>
+</resources>
